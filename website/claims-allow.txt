@@ -1,0 +1,5 @@
+# Structural numbers: the arXiv identifier and venue year
+2511.05179
+2025
+05179
+2511

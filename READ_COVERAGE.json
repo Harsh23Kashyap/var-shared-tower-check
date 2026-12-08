@@ -1,0 +1,82 @@
+{
+ "paper": {
+  "title": "Evaluating Spatio-Temporal Forecasting Trade-offs Between Graph Neural Networks and Foundation Models",
+  "version": "arXiv 2511.05179v2; DOI 10.1145/3736425.3771958",
+  "url": "https://arxiv.org/abs/2511.05179v2",
+  "pdf_sha256": "e0b0d37b196ceb7ad166b21bbbd39ddf894ebece736319fcb9eaf20f1d0d314f"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Related Works",
+  "3 Overview of Time Series Forecasting Models",
+  "Table 1 (TSFM attributes)",
+  "4 Methodology (experimental design, ensemble similarity, 4.1 model building and implementation)",
+  "5 Experimental Results A (baselines and TSFMs)",
+  "Table 2 (baseline MAE/RMSE)",
+  "Table 3 (TSFM MAE/RMSE)",
+  "5 Experimental Results B (STGNNs)",
+  "Table 4 (STGNN MAE/RMSE)",
+  "6 Discussion",
+  "7 Conclusion",
+  "Appendix A Sensor layout",
+  "Appendix B Sensor selection",
+  "Appendix C GNN working example",
+  "Appendix D TSFM forecast plots (captions)"
+ ],
+ "pages_total": 13,
+ "pages_read": 8,
+ "pages_skimmed": 5,
+ "pages_note": "Read in full from the arXiv LaTeX source: PDF pages 1 to 5 and 7 to 9. Skimmed: page 6 (references) and pages 10 to 13 (no extractable text).",
+ "figures_total": 6,
+ "figures_inspected": [],
+ "figures_note": "The reproduced result is Table 2, read from the LaTeX source, which keeps every value. No figure belongs to Table 2. Figures 1, A.1, A.2, B.1, B.2 and D.1 were read by caption only and not opened as images.",
+ "code": {
+  "repo": "https://github.com/UIUC-MONET-Projects/Benchmarking-Spatiotemporal-Forecast-Models",
+  "commit": "e218bf86ac7807f817ae455bffc9f00160e589c1",
+  "license": "none (README claims MIT; no LICENSE file in the repository)",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 104
+   },
+   {
+    "path": "models/Baseline/Baseline_Time_Series_Models.ipynb",
+    "lines": 305
+   },
+   {
+    "path": "data/post_processed/Dataset_perSampling_pernodeConfig.zip (file list, header and row count of temperature_data_5min_25.csv)",
+    "lines": 2605
+   },
+   {
+    "path": "models/Baseline/Baseline_Results.zip (file list; VAR_15mins_16Nodes metrics.csv and agg_metrics.csv)",
+    "lines": 8
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "models/stgnn/",
+   "reason": "STGNN path not reproduced at this stage"
+  },
+  {
+   "path": "models/tsfm/, models/MOIRAI/, models/TimesFM/, zero-shot/",
+   "reason": "TSFM path not reproduced at this stage"
+  },
+  {
+   "path": "models/Baseline/Baseline_Models_Plots.ipynb",
+   "reason": "plotting only"
+  },
+  {
+   "path": "data/visualization/",
+   "reason": "correlation plots, not on the reproduced path"
+  }
+ ],
+ "open_questions": [
+  "The training script Benchmark_STGNN_for_STLF/SpatioTemporal_TS_with_Graph.py is not in the repository; VAR lag order, scaling and window stride must be inferred.",
+  "Each released result folder has metrics.csv and agg_metrics.csv; for VAR 15 min / 16 nodes metrics.csv matches Table 2 (MAE 2.146) while agg_metrics.csv reports MAE 32.07. What agg_metrics aggregates is unknown.",
+  "Table 2 comes from a single split with no seeds or variance; is the ranking stable across splits?",
+  "The 5-minute CSV has 2,604 rows from 2018-11-01 00:00 to 2018-11-10 00:55, slightly over 9 days; the exact day boundaries of the 5/2/2 split are not stated."
+ ]
+}

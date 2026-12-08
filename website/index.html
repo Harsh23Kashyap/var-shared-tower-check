@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Same towers, same verdict: rescoring the VAR node-count result</title>
+  <meta name="description" content="Rescoring the 8-node and 25-node VAR temperature forecasts on the 8 towers both runs forecast.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="source-line">An independent study of one table in arXiv 2511.05179v2, BuildSys 2025</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The file may be missing or damaged. Check your connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <h1>Does the 25-node VAR still win when both runs are scored on the same 8 towers?</h1>
+
+      <div class="split">
+        <section class="paper-half" aria-labelledby="paper-claim">
+          <h2 id="paper-claim">What the paper reported, on different tower sets</h2>
+          <p>The paper benchmarks temperature forecasting models on readings from 25 sensor towers. In its Table 2, a VAR model fed all 25 towers has lower error than one fed 8 towers, a mean gap of <span class="fig">0.6375</span> degrees C across the 15 to 60 minute rates.</p>
+          <p>Each Table 2 cell averages error over the towers that run forecasts. So the 8-node cell is scored on 8 towers and the 25-node cell on 25. The comparison mixes more input with a different set of scored towers.</p>
+        </section>
+
+        <section class="our-half" aria-labelledby="our-answer">
+          <h2 id="our-answer">What we measured on the 8 shared towers</h2>
+          <p class="headline-figure"><span class="fig big">0.636</span> degrees C lower MAE for the 25-node VAR</p>
+          <p>Pooled over the 15 to 60 minute rates, 95% interval <span class="fig">0.177</span> to <span class="fig">1.198</span>, from 11 of 11 four-hour blocks and 383 forecast origins. It clears the preregistered floor of <span class="fig">0.319</span>, so the paper's reading holds.</p>
+          <p class="control">Control at 60 minutes, same 8 towers: the 8-node VAR scores MAE <span class="fig">3.366</span>, the 25-node VAR <span class="fig">2.212</span>.</p>
+          <p><button id="open-example" type="button" class="primary">Inspect the saved 60 minute case</button></p>
+        </section>
+      </div>
+
+      <section class="towers" aria-labelledby="towers-h">
+        <h2 id="towers-h">The 25 towers, with the 8 both runs forecast</h2>
+        <div id="tower-strip" class="tower-strip" role="img" aria-label="25 tower cells; the first 8 are marked as forecast by both the 8-node and the 25-node run"></div>
+        <p class="note"><span class="key shared" aria-hidden="true"></span> Scored in our comparison (forecast by both runs) <span class="key other" aria-hidden="true"></span> Input to the 25-node run only</p>
+      </section>
+
+      <section id="tool" class="tool" aria-labelledby="tool-h">
+        <h2 id="tool-h">Inspect one sampling rate on the 8 shared towers</h2>
+        <div class="tool-controls">
+          <fieldset>
+            <legend>Sampling rate</legend>
+            <div id="rate-options" class="rate-options"></div>
+          </fieldset>
+          <div class="compare-field">
+            <label for="compare">Compare with</label>
+            <select id="compare"></select>
+          </div>
+        </div>
+
+        <div class="evidence stack-grid" id="evidence"></div>
+
+        <figure class="chart">
+          <figcaption id="chart-cap">MAE in degrees C on the 8 shared towers, 8-node VAR (hollow) to 25-node VAR (solid), by sampling rate</figcaption>
+          <div class="scroll-region" role="region" aria-labelledby="chart-cap" tabindex="0">
+            <svg id="dumbbell" viewBox="0 0 640 260" role="img" aria-label="Chart values load with the saved results"></svg>
+          </div>
+        </figure>
+
+        <div class="tool-actions">
+          <button id="play" type="button">Step through the four rates</button>
+          <span id="playstate" class="playstate" aria-live="polite">Ready</span>
+          <p id="reduced-note" class="note" hidden>Motion is reduced, so the rates are not stepped automatically. Pick each rate above.</p>
+          <button id="export" type="button" class="primary">Export this comparison as JSON</button>
+        </div>
+        <p class="note">The export carries the data hash and claim ids. Check it with <code>python3 website/tools/check_export.py &lt;file&gt;</code>.</p>
+      </section>
+
+      <section class="details" aria-labelledby="more-h">
+        <h2 id="more-h">Methods, checks and limits</h2>
+
+        <details>
+          <summary>The paper: what it set out to do</summary>
+          <p>The paper asks how graph neural networks and zero-shot foundation models trade accuracy against cost for forecasting temperature across a network of field sensors. It compares classical baselines (VAR, GRU, Transformer), foundation models and graph models on readings from 25 towers, at several sampling rates and node counts. VAR, a linear model that predicts each tower from recent values of all input towers, is the strongest classical baseline from 15 to 60 minutes.</p>
+        </details>
+
+        <details>
+          <summary>What we reproduced from the released outputs</summary>
+          <p>We did not refit any model. The authors release the VAR forecasts and targets behind Table 2. Our own metric code recomputes 15 of 15 Table 2 VAR cells within <span class="fig">0.006</span> (worst <span class="fig">0.0054</span>). Label: released-output replay.</p>
+        </details>
+
+        <details>
+          <summary>Our extension: rescoring on the shared towers</summary>
+          <p>The 8-node run forecasts the first 8 towers of the 25-node run's tower order. We score both runs on only those 8 towers, at the same forecast origins and horizons, and take the gap as 8-node MAE minus 25-node MAE. A cluster bootstrap over four-hour blocks gives the interval. The rule was sealed before the run: the benefit holds if the gap is at least half the reported gap (<span class="fig">0.319</span>) and the interval sits above zero.</p>
+          <p>Per rate, 2 of 4 intervals include zero (15 and 30 minutes), so the effect is clear at 45 and 60 minutes and uncertain at the faster rates on their own. The composition term, how much the 25-node MAE moves when scored on all 25 towers instead of the shared 8, stays under <span class="fig">0.02</span> degrees C at every rate.</p>
+        </details>
+
+        <details>
+          <summary>Checks on our numbers</summary>
+          <p>An independent validator, written from the protocol and the released arrays only, passes 70 of 70 checks and rejects 7 of 7 planted corruptions. A clean rerun matched 53 of 53 extension fields and 135 of 135 baseline fields; a different bootstrap seed moved interval bounds by at most <span class="fig">0.0133</span>.</p>
+        </details>
+
+        <details>
+          <summary>Limits of this comparison</summary>
+          <p>VAR was not refit: the training script is not released and the lag order is not stated. Everything comes from one 2-day test segment, so the interval is wide even though its sign is clear. Only the first 8 towers are shared by both runs; other tower subsets, the GRU and Transformer rows, the foundation models and the graph models are not covered.</p>
+        </details>
+
+        <details>
+          <summary>Every claim on this page</summary>
+          <ul id="claim-list" class="claim-list"></ul>
+        </details>
+
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: arXiv 2511.05179v2, published at BuildSys 2025, CC BY.</li>
+            <li>Code and data: the authors' public repository. It has no license file, so none of its code is copied here; our scoring was written separately.</li>
+            <li>This page: our own code and text.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Evaluating Spatio-Temporal Forecasting Trade-offs Between Graph Neural Networks and Foundation Models"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

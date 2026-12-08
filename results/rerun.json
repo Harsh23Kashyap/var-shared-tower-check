@@ -1,0 +1,31 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked uv environment (environment/.venv from environment/uv.lock, Python 3.12.13), no new build; python -B -s, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, PYTHONPYCACHEPREFIX set to a new empty temp dir (still empty after the run); seal checked by the runner before analysis",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<new temp dir> PYTHONNOUSERSITE=1 ./environment/.venv/bin/python -B -s ./runs/rerun-2/rerun.py",
+  "cd ../../toolkit && python3 -m prt heavy -- env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<new temp dir> ./environment/.venv/bin/python -B -s ./scripts/baseline_replay.py ./runs/rerun-2/baseline-replay.json"
+ ],
+ "rerun_dir": "runs/rerun-2",
+ "reran": [
+  "method and control: 8-node and 25-node VAR common-node scoring, all 4 rates, bootstrap (src/run_extension.py analyse, protocol seed 20261206)",
+  "same analysis with seed 20261207",
+  "baseline replay of 15 Table 2 VAR cells (scripts/baseline_replay.py)"
+ ],
+ "compared": [
+  "results/extension/primary.json vs runs/rerun-2/primary.json: all 53 leaf fields",
+  "results/baseline/replay.json vs runs/rerun-2/baseline-replay.json: all 135 leaf fields",
+  "results/extension/primary.json vs runs/rerun-2/primary-seed2.json: interval bounds within 0.02, every other field except seed exact"
+ ],
+ "excluded_fields": [
+  "timings (none recorded in the outputs)",
+  "seed (differs by design in the second-seed run)"
+ ],
+ "tolerances": {
+  "same_seed": "exact equality",
+  "different_seed_interval_bounds": 0.02
+ },
+ "matched": true,
+ "differences": [],
+ "different_seed_max_bound_diff": 0.013302137469965114,
+ "earlier_attempt": "runs/rerun-1 used python -I, which ignores PYTHONPYCACHEPREFIX, so existing src/__pycache__ could have been read; it gave the same numbers, and runs/rerun-2 is the reported clean rerun"
+}

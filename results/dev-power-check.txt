@@ -1,0 +1,2 @@
+dev slice: 5 min only, VAR 8 vs 25 nodes scored on the common 8 nodes
+windows=541 blocks=11 gap=-0.1141 ci95=[-0.3468,0.1206] halfwidth=0.2337 block_sd=0.4281 se=0.1291

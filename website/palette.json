@@ -1,0 +1,124 @@
+{
+ "pairs": [
+  {
+   "name": "light body text",
+   "fg": "#2a2118",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text",
+   "fg": "#5c5045",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text",
+   "fg": "#994c00",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light text on selected band",
+   "fg": "#2a2118",
+   "bg": "#ece3d2",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on band",
+   "fg": "#5c5045",
+   "bg": "#ece3d2",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on band",
+   "fg": "#994c00",
+   "bg": "#ece3d2",
+   "kind": "text"
+  },
+  {
+   "name": "light primary button",
+   "fg": "#ffffff",
+   "bg": "#994c00",
+   "kind": "text"
+  },
+  {
+   "name": "light control border",
+   "fg": "#8a7b68",
+   "bg": "#f6f1e7",
+   "kind": "ui"
+  },
+  {
+   "name": "light 8-node mark",
+   "fg": "#5c5045",
+   "bg": "#f6f1e7",
+   "kind": "ui"
+  },
+  {
+   "name": "light 25-node mark",
+   "fg": "#994c00",
+   "bg": "#f6f1e7",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text",
+   "fg": "#efe6d8",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text",
+   "fg": "#bfb2a0",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text",
+   "fg": "#e8a55e",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on selected band",
+   "fg": "#efe6d8",
+   "bg": "#2a231c",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on band",
+   "fg": "#bfb2a0",
+   "bg": "#2a231c",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on band",
+   "fg": "#e8a55e",
+   "bg": "#2a231c",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary button",
+   "fg": "#1a1612",
+   "bg": "#e8a55e",
+   "kind": "text"
+  },
+  {
+   "name": "dark control border",
+   "fg": "#8f8170",
+   "bg": "#1a1612",
+   "kind": "ui"
+  },
+  {
+   "name": "dark 8-node mark",
+   "fg": "#bfb2a0",
+   "bg": "#1a1612",
+   "kind": "ui"
+  },
+  {
+   "name": "dark 25-node mark",
+   "fg": "#e8a55e",
+   "bg": "#1a1612",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the 8 towers both runs forecast, the 25-node VAR beats the 8-node VAR by 0.636 degrees C in MAE, pooled over 15 to 60 minutes (95% interval 0.177 to 1.198; 11 of 11 blocks; 383 origins).",
+   "display_values": [
+    "8",
+    "25",
+    "0.636",
+    "15",
+    "60",
+    "95%",
+    "0.177",
+    "1.198",
+    "11",
+    "383"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The reported mean gap in Table 2 is 0.6375 and the preregistered floor was 0.319, so the verdict is input-side benefit, which agrees with the paper.",
+   "display_values": [
+    "2",
+    "0.6375",
+    "0.319"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Control: the 8-node VAR on the same 8 towers has MAE 2.382, 2.597, 2.589 and 3.366 at 15, 30, 45 and 60 minutes; the 25-node VAR on those towers has 2.146, 2.075, 1.956 and 2.212.",
+   "display_values": [
+    "8",
+    "25",
+    "2.382",
+    "2.597",
+    "2.589",
+    "3.366",
+    "15",
+    "30",
+    "45",
+    "60",
+    "2.146",
+    "2.075",
+    "1.956",
+    "2.212"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Per-rate gaps are 0.236 (-0.131 to 0.689), 0.523 (-0.058 to 1.214), 0.633 (0.161 to 1.201) and 1.155 (0.577 to 1.855); 2 of 4 intervals include zero.",
+   "display_values": [
+    "0.236",
+    "-0.131",
+    "0.689",
+    "0.523",
+    "-0.058",
+    "1.214",
+    "0.633",
+    "0.161",
+    "1.201",
+    "1.155",
+    "0.577",
+    "1.855",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The composition term is -0.008, -0.002, -0.004 and 0.017, so the tower set scored barely moves the 25-node MAE.",
+   "display_values": [
+    "-0.008",
+    "-0.002",
+    "-0.004",
+    "0.017",
+    "25",
+    "0.02"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The released VAR outputs reproduce 15 of 15 Table 2 VAR cells within 0.006 (worst 0.0054).",
+   "display_values": [
+    "15",
+    "0.006",
+    "0.0054"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "An independent validator passes 70 of 70 checks and rejects 7 of 7 planted corruptions.",
+   "display_values": [
+    "70",
+    "7"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A clean rerun matched 53 of 53 extension fields and 135 of 135 baseline fields; a different seed moved interval bounds by at most 0.0133.",
+   "display_values": [
+    "53",
+    "135",
+    "0.0133"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "VAR was not refit: the training script is not released and the lag order is not stated; one 2-day test segment was scored.",
+   "display_values": [
+    "2"
+   ]
+  }
+ ],
+ "rates": [
+  {
+   "rate_min": "15",
+   "mae_8node": "2.382",
+   "mae_25node": "2.146",
+   "gap": "0.236",
+   "ci_low": "-0.131",
+   "ci_high": "0.689",
+   "composition": "-0.008",
+   "interval_includes_zero": true
+  },
+  {
+   "rate_min": "30",
+   "mae_8node": "2.597",
+   "mae_25node": "2.075",
+   "gap": "0.523",
+   "ci_low": "-0.058",
+   "ci_high": "1.214",
+   "composition": "-0.002",
+   "interval_includes_zero": true
+  },
+  {
+   "rate_min": "45",
+   "mae_8node": "2.589",
+   "mae_25node": "1.956",
+   "gap": "0.633",
+   "ci_low": "0.161",
+   "ci_high": "1.201",
+   "composition": "-0.004",
+   "interval_includes_zero": false
+  },
+  {
+   "rate_min": "60",
+   "mae_8node": "3.366",
+   "mae_25node": "2.212",
+   "gap": "1.155",
+   "ci_low": "0.577",
+   "ci_high": "1.855",
+   "composition": "0.017",
+   "interval_includes_zero": false
+  }
+ ],
+ "data_sha256": "37a07eaedd0ae2a699ed460f35fb9b29a0a5646b7eea1cf2ef8ef4fb8e00990e"
+}

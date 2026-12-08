@@ -1,0 +1,9 @@
+{
+ "slug": "var-shared-tower-check",
+ "institution": "University of Illinois Urbana-Champaign",
+ "area": "cyber-physical systems: spatiotemporal temperature forecasting on sensor towers",
+ "accent": "#994c00",
+ "type_pairing": "Avenir Next Condensed headings / Iowan Old Style text / SF Mono figures",
+ "archetype": "thermograph-log split: question and the paper result first, then a rate selector over the shared towers",
+ "signature": "tower strip of 25 sensors with the shared 8 marked, beside a per-rate dumbbell of 8-node and 25-node MAE with interval whiskers"
+}

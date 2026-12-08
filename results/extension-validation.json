@@ -1,0 +1,447 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/primary.json": "3ada3aceafa36013882a52e7f9a3671c21ddfe8c7ca2a1d7011740a3f6de8cd6",
+  "environment/inputs.sha256": "aac6812a44d0efb7aed4140fc936fa3c43b6dafff9d4141461cab2b2f6223b7a"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input file sha256 match environment/inputs.sha256",
+   "ok": true,
+   "detail": "16 of 16 files"
+  },
+  {
+   "name": "array contents match the hashed release files",
+   "ok": true,
+   "detail": "0 of 16 arrays differ"
+  },
+  {
+   "name": "shape 15 min 8 nodes",
+   "ok": true,
+   "detail": "(2912, 8) vs (2912, 8), expected 182x16 rows"
+  },
+  {
+   "name": "shape 15 min 25 nodes",
+   "ok": true,
+   "detail": "(2912, 25) vs (2912, 25), expected 182x16 rows"
+  },
+  {
+   "name": "8-node towers are the first 8 of the 25-node run at 15 min",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "origins step one sample at 15 min (overlapping targets agree)",
+   "ok": true,
+   "detail": "max diff 0.00e+00"
+  },
+  {
+   "name": "shape 30 min 8 nodes",
+   "ok": true,
+   "detail": "(736, 8) vs (736, 8), expected 92x8 rows"
+  },
+  {
+   "name": "shape 30 min 25 nodes",
+   "ok": true,
+   "detail": "(736, 25) vs (736, 25), expected 92x8 rows"
+  },
+  {
+   "name": "8-node towers are the first 8 of the 25-node run at 30 min",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "origins step one sample at 30 min (overlapping targets agree)",
+   "ok": true,
+   "detail": "max diff 0.00e+00"
+  },
+  {
+   "name": "shape 45 min 8 nodes",
+   "ok": true,
+   "detail": "(310, 8) vs (310, 8), expected 62x5 rows"
+  },
+  {
+   "name": "shape 45 min 25 nodes",
+   "ok": true,
+   "detail": "(310, 25) vs (310, 25), expected 62x5 rows"
+  },
+  {
+   "name": "8-node towers are the first 8 of the 25-node run at 45 min",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "origins step one sample at 45 min (overlapping targets agree)",
+   "ok": true,
+   "detail": "max diff 0.00e+00"
+  },
+  {
+   "name": "shape 60 min 8 nodes",
+   "ok": true,
+   "detail": "(188, 8) vs (188, 8), expected 47x4 rows"
+  },
+  {
+   "name": "shape 60 min 25 nodes",
+   "ok": true,
+   "detail": "(188, 25) vs (188, 25), expected 47x4 rows"
+  },
+  {
+   "name": "8-node towers are the first 8 of the 25-node run at 60 min",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "origins step one sample at 60 min (overlapping targets agree)",
+   "ok": true,
+   "detail": "max diff 0.00e+00"
+  },
+  {
+   "name": "reported mean gap from Table 2",
+   "ok": true,
+   "detail": "0.6375"
+  },
+  {
+   "name": "decision floor is half the reported gap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rates are 15, 30, 45, 60 (5 min dev slice excluded)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n_boot and seed per protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint recomputed",
+   "ok": true,
+   "detail": "recomputed 0.636483069582 vs 0.636483069582"
+  },
+  {
+   "name": "pooled 95% interval within 0.03",
+   "ok": true,
+   "detail": "recomputed 0.176853 to 1.197795"
+  },
+  {
+   "name": "block count",
+   "ok": true,
+   "detail": "11 blocks"
+  },
+  {
+   "name": "15 min origin count",
+   "ok": true,
+   "detail": "182"
+  },
+  {
+   "name": "15 min block count",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "15 min gap_common8",
+   "ok": true,
+   "detail": "0.236142472006"
+  },
+  {
+   "name": "15 min gap_all_nodes",
+   "ok": true,
+   "detail": "0.244354058659"
+  },
+  {
+   "name": "15 min composition_term",
+   "ok": true,
+   "detail": "-0.008211586653"
+  },
+  {
+   "name": "15 min mae25_first8",
+   "ok": true,
+   "detail": "2.146094609615"
+  },
+  {
+   "name": "15 min mae25_other17",
+   "ok": true,
+   "detail": "2.134018746889"
+  },
+  {
+   "name": "15 min interval within 0.03",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "15 min identity full gap = common gap - composition",
+   "ok": true,
+   "detail": "4.16e-16"
+  },
+  {
+   "name": "15 min 8 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "2.3822"
+  },
+  {
+   "name": "15 min 25 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "2.1379"
+  },
+  {
+   "name": "30 min origin count",
+   "ok": true,
+   "detail": "92"
+  },
+  {
+   "name": "30 min block count",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "30 min gap_common8",
+   "ok": true,
+   "detail": "0.522606284074"
+  },
+  {
+   "name": "30 min gap_all_nodes",
+   "ok": true,
+   "detail": "0.524856099023"
+  },
+  {
+   "name": "30 min composition_term",
+   "ok": true,
+   "detail": "-0.002249814949"
+  },
+  {
+   "name": "30 min mae25_first8",
+   "ok": true,
+   "detail": "2.074728691141"
+  },
+  {
+   "name": "30 min mae25_other17",
+   "ok": true,
+   "detail": "2.071420139745"
+  },
+  {
+   "name": "30 min interval within 0.03",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "30 min identity full gap = common gap - composition",
+   "ok": true,
+   "detail": "-1.11e-16"
+  },
+  {
+   "name": "30 min 8 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "2.5973"
+  },
+  {
+   "name": "30 min 25 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "2.0725"
+  },
+  {
+   "name": "45 min origin count",
+   "ok": true,
+   "detail": "62"
+  },
+  {
+   "name": "45 min block count",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "45 min gap_common8",
+   "ok": true,
+   "detail": "0.632642211453"
+  },
+  {
+   "name": "45 min gap_all_nodes",
+   "ok": true,
+   "detail": "0.637017470556"
+  },
+  {
+   "name": "45 min composition_term",
+   "ok": true,
+   "detail": "-0.004375259103"
+  },
+  {
+   "name": "45 min mae25_first8",
+   "ok": true,
+   "detail": "1.956155897244"
+  },
+  {
+   "name": "45 min mae25_other17",
+   "ok": true,
+   "detail": "1.949721692681"
+  },
+  {
+   "name": "45 min interval within 0.03",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "45 min identity full gap = common gap - composition",
+   "ok": true,
+   "detail": "-1.11e-16"
+  },
+  {
+   "name": "45 min 8 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "2.5888"
+  },
+  {
+   "name": "45 min 25 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "1.9518"
+  },
+  {
+   "name": "60 min origin count",
+   "ok": true,
+   "detail": "47"
+  },
+  {
+   "name": "60 min block count",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "60 min gap_common8",
+   "ok": true,
+   "detail": "1.154541310795"
+  },
+  {
+   "name": "60 min gap_all_nodes",
+   "ok": true,
+   "detail": "1.137651821109"
+  },
+  {
+   "name": "60 min composition_term",
+   "ok": true,
+   "detail": "0.016889489686"
+  },
+  {
+   "name": "60 min mae25_first8",
+   "ok": true,
+   "detail": "2.211781950073"
+  },
+  {
+   "name": "60 min mae25_other17",
+   "ok": true,
+   "detail": "2.236619434906"
+  },
+  {
+   "name": "60 min interval within 0.03",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "60 min identity full gap = common gap - composition",
+   "ok": true,
+   "detail": "4.44e-16"
+  },
+  {
+   "name": "60 min 8 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "3.3663"
+  },
+  {
+   "name": "60 min 25 nodes MAE within 0.006 of Table 2",
+   "ok": true,
+   "detail": "2.2287"
+  },
+  {
+   "name": "verdict follows the protocol rule",
+   "ok": true,
+   "detail": "input-side benefit"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder 15 min 8-node forecast origins",
+   "rejected": true,
+   "failed_checks": [
+    "array contents match the hashed release files",
+    "8-node towers are the first 8 of the 25-node run at 15 min",
+    "pooled 95% interval within 0.03",
+    "15 min interval within 0.03"
+   ]
+  },
+  {
+   "name": "change the pooled score by 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed"
+   ]
+  },
+  {
+   "name": "change the 45 min gap by 0.005",
+   "rejected": true,
+   "failed_checks": [
+    "45 min gap_common8"
+   ]
+  },
+  {
+   "name": "drop the first 30 min origin from both runs",
+   "rejected": true,
+   "failed_checks": [
+    "array contents match the hashed release files",
+    "shape 30 min 8 nodes",
+    "shape 30 min 25 nodes",
+    "primary endpoint recomputed",
+    "30 min origin count",
+    "30 min gap_common8"
+   ]
+  },
+  {
+   "name": "swap a shared tower with an unshared one in the 60 min 25-node forecast",
+   "rejected": true,
+   "failed_checks": [
+    "array contents match the hashed release files",
+    "primary endpoint recomputed",
+    "60 min gap_common8",
+    "60 min gap_all_nodes",
+    "60 min composition_term",
+    "60 min mae25_first8"
+   ]
+  },
+  {
+   "name": "flip the verdict label",
+   "rejected": true,
+   "failed_checks": [
+    "verdict follows the protocol rule"
+   ]
+  },
+  {
+   "name": "relabel the 25-node forecast as the 8-node run at 15 min",
+   "rejected": true,
+   "failed_checks": [
+    "array contents match the hashed release files",
+    "primary endpoint recomputed",
+    "pooled 95% interval within 0.03",
+    "15 min gap_common8",
+    "15 min gap_all_nodes",
+    "15 min interval within 0.03"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.6364830695818464,
+  "ci95": [
+   0.176853344851699,
+   1.1977948536223497
+  ],
+  "blocks": 11,
+  "per_rate_gap_common8": {
+   "15": 0.23614247200580743,
+   "30": 0.5226062840741613,
+   "45": 0.632642211452607,
+   "60": 1.15454131079481
+  }
+ },
+ "tolerances": {
+  "exact": 1e-09,
+  "interval_bounds": 0.03
+ }
+}

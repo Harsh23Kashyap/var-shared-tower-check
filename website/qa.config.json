@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["stf-tradeoffs-prefs"],
+  "steps": [
+    {"name": "choose the 15 minute rate", "actions": [{"click": "#rate-15"}], "expect": [{"text": ["#ev-gap", "0.236"]}, {"text": ["#ev-zero", "yes"]}]},
+    {"name": "compare with 60 minutes", "actions": [{"select": ["#compare", "60"]}], "expect": [{"text": ["#cmp-gap", "1.155"]}, {"text": ["#cmp-ci", "0.577 to 1.855"]}]},
+    {"name": "open the saved example", "actions": [{"click": "#open-example"}], "expect": [{"text": ["#ev-mae8", "3.366"]}]},
+    {"name": "open the limits", "actions": [{"click": "details:nth-of-type(5) summary"}], "expect": [{"visible": "details:nth-of-type(5) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#reduced-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

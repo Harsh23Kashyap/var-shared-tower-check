@@ -1,0 +1,13 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./runs/extension-1/wrap.py (wraps ./environment/.venv/bin/python ./src/run_extension.py in prt.integrity.run_with_receipt)",
+ "started": "2026-12-06T02:50:39+0530",
+ "finished": "2026-12-06T02:50:40+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/primary.json",
+  "runs/extension-1/receipt.json.gz",
+  "runs/extension-1/progress.jsonl"
+ ],
+ "receipts": 1
+}
