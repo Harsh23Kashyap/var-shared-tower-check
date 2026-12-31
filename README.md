@@ -48,7 +48,7 @@ released-output replay (baseline and extension), locally frozen (protocol), sepa
 
 Our code is MIT (LICENSE). The paper is CC BY. The paper's code repository has no license file, so none of its code is copied here; see DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md.
 
-This study was prepared with AI assistance and checked by its author. It is not affiliated with or endorsed by the paper's authors or the University of Illinois.
+It is not affiliated with or endorsed by the paper's authors or the University of Illinois.
 
 ## Running the scripts from this repository
 
