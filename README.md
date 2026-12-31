@@ -1,5 +1,7 @@
 # Shared-tower check of the VAR node-count result
 
+[Open the interactive study](https://harsh23kashyap.github.io/var-shared-tower-check/)
+
 An independent study of one table in "Evaluating Spatio-Temporal Forecasting Trade-offs Between Graph Neural Networks and Foundation Models" (arXiv 2511.05179v2, BuildSys 2025). The paper forecasts temperature from a network of 25 sensor towers and reports, in Table 2, that a VAR model fed 25 towers has a lower error than one fed 8 towers. Those two numbers are averaged over different tower sets (25 towers versus 8), so part of the difference could come from which towers were scored.
 
 ## Question

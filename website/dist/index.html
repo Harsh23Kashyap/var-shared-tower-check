@@ -3,11 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <title>Same towers, same verdict: rescoring the VAR node-count result</title>
   <meta name="description" content="Rescoring the 8-node and 25-node VAR temperature forecasts on the 8 towers both runs forecast.">
-  <script type="module" crossorigin src="/var-shared-tower-check/assets/main-C-7XSFWP.js"></script>
+  <script type="module" crossorigin src="/var-shared-tower-check/assets/main-kWfovjYy.js"></script>
   <link rel="stylesheet" crossorigin href="/var-shared-tower-check/assets/main-Da636OTL.css">
 </head>
 <body>
@@ -15,14 +14,15 @@
   <header class="masthead">
     <p class="source-line">An independent study of one table in arXiv 2511.05179v2, BuildSys 2025</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" class="error" hidden>
-      <p>The saved results could not be loaded. The file may be missing or damaged. Check your connection and try again.</p>
+      <p>Couldn’t load the saved results. Check your connection and try again.</p>
       <button id="retry" type="button">Retry</button>
     </div>
     <div id="app" hidden>
-      <h1>Does the 25-node VAR still win when both runs are scored on the same 8 towers?</h1>
+      <h1>Does the larger weather model win on the same eight towers?</h1>
+      <p><strong>On the eight shared towers, the larger model lowered mean absolute temperature error by 0.64 °C in the released forecasts.</strong></p>
 
       <div class="split">
         <section class="paper-half" aria-labelledby="paper-claim">
@@ -126,5 +126,5 @@
     <p>Built by Harsh Kashyap.</p>
     <p>An independent study of "Evaluating Spatio-Temporal Forecasting Trade-offs Between Graph Neural Networks and Foundation Models"; not affiliated with or endorsed by its authors.</p>
   </footer>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/var-shared-tower-check">Source and supplied research evidence</a></p></body>
+</body>
 </html>

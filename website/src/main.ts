@@ -142,11 +142,15 @@ let chartWidth = 0;
 function watchChartWidth(): void {
   const region = document.querySelector<SVGSVGElement>("#dumbbell")?.parentElement;
   if (!region || typeof ResizeObserver === "undefined") return;
+  let resizeFrame = 0;
   new ResizeObserver(() => {
-    const now = region.clientWidth;
-    if (Math.abs(now - chartWidth) < 8) return;
-    chartWidth = now;
-    renderChart();
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(() => {
+      const now = region.clientWidth;
+      if (Math.abs(now - chartWidth) < 8) return;
+      chartWidth = now;
+      renderChart();
+    });
   }).observe(region);
 }
 
