@@ -8,6 +8,7 @@
   <meta name="description" content="Rescoring the 8-node and 25-node VAR temperature forecasts on the 8 towers both runs forecast.">
   <script type="module" crossorigin src="/var-shared-tower-check/assets/main-kWfovjYy.js"></script>
   <link rel="stylesheet" crossorigin href="/var-shared-tower-check/assets/main-Da636OTL.css">
+<style>.opening-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:0.2em}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,6 +23,7 @@
     </div>
     <div id="app" hidden>
       <h1>Does the larger weather model win on the same eight towers?</h1>
+          <p><a class="opening-jump" href="#tool">Compare the saved tower results</a></p>
       <p><strong>On the eight shared towers, the larger model lowered mean absolute temperature error by 0.64 °C in the released forecasts.</strong></p>
 
       <div class="split">
@@ -46,7 +48,7 @@
         <p class="note"><span class="key shared" aria-hidden="true"></span> Scored in our comparison (forecast by both runs) <span class="key other" aria-hidden="true"></span> Input to the 25-node run only</p>
       </section>
 
-      <section id="tool" class="tool" aria-labelledby="tool-h">
+      <section id="tool" tabindex="-1" class="tool" aria-labelledby="tool-h">
         <h2 id="tool-h">Inspect one sampling rate on the 8 shared towers</h2>
         <div class="tool-controls">
           <fieldset>
